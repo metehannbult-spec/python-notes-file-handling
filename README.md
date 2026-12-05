@@ -1,4 +1,4 @@
-# Python Notes – File Handling
+# Python Notes: File Handling
 
 Part of my Python learning journal, where I document the topics I study as a Software Engineering student.
 
