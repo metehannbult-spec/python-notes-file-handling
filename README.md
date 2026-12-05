@@ -1,9 +1,19 @@
-Bugün Python programlama dilinde dosyalar konusu üzerinde zorlandım. 
+# Python Notes – File Handling
 
-Python’da dosya açma, kapatma ve içerik okuma işlemlerinin ne işe yaradığını öğrendim. 
+Part of my Python learning journal, where I document the topics I study as a Software Engineering student.
 
-Dosyalar, yazdığımız kodların daha düzenli olmasını sağlar ve verilere daha kolay ulaşmamıza yardımcı olur. 
+## What I worked on
 
-Bu konuya çok vakit ayırdım ama hala tam olarak iyi seviyede değilim. 
+File handling was one of the most challenging Python topics for me. In this session I focused on the core operations:
 
-Zamanla pratik yaparak daha iyi olacağımı düşünüyorum.
+- **Opening** files with `open()` and choosing the right mode (`r`, `w`, `a`)
+- **Reading** file contents
+- **Closing** files properly to free system resources
+
+## Why it matters
+
+Working with files keeps programs organized and makes it easy to store data and access it later, instead of keeping everything in memory.
+
+## Reflection
+
+I spent a lot of time on this topic and I am not fully confident with it yet. I plan to keep practicing with small exercises until it becomes second nature.
